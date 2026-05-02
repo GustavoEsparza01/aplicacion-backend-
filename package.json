@@ -1,0 +1,16 @@
+{
+  "name": "proyecto-clientes",
+  "version": "1.0.0",
+  "description": "API REST para gestión de clientes",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "seed": "node src/db/seed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1"
+  }
+}

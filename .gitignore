@@ -1,0 +1,28 @@
+# Dependencias de Node.js — NO subir a GitHub
+node_modules/
+
+# Variables de entorno (contraseñas, claves API, etc.)
+.env
+.env.local
+.env.*.local
+
+# Base de datos local (se regenera con: npm run seed)
+src/db/data.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores de código
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Cobertura de pruebas
+coverage/
